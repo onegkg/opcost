@@ -1,0 +1,6 @@
+[tools]
+dotnet = "sts"
+"dotnet:roslyn-language-server" = { version = "latest", prerelease = true }
+
+[settings]
+idiomatic_version_file_enable_tools = ["dotnet"]

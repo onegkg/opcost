@@ -1,0 +1,16 @@
+# I have node = "latest" in my global mise.toml to reduce friction but it shouldn't technically be necessary
+
+[tools]
+bun = "latest"
+"npm:typescript" = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["bun"]
+
+[tasks.init]
+description = "Run once to setup your project"
+run = '''
+# I'll create a seperate react template if I ever god forbid need to do react development
+bun init -m -y
+echo "Default setup complete, if you have custom setup, do it now"
+'''

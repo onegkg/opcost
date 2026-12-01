@@ -1,0 +1,15 @@
+# uv manages your python version
+
+[tools]
+uv = "latest"
+ruff = "latest"
+ty = "latest"
+
+[settings]
+python.uv_venv_auto = "create|source"
+
+[tasks.init]
+description = "Run once to setup your project"
+run = '''
+echo "No default setup to perform, if you have custom setup to perform, do it now"
+'''
