@@ -1,0 +1,11 @@
+# I assume you have bash on your path, if not why are you using this...
+[tools]
+"npm:bash-language-server" = "latest"
+shellcheck = "latest"
+shfmt = "latest"
+
+[tasks.init]
+description = "Run once to setup your project"
+run = '''
+echo "No default setup to perform, if you have custom setup to perform, do it now"
+'''

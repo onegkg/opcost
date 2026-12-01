@@ -4,6 +4,7 @@ set -euo pipefail
 print_supported_languages() {
     echo "   - python"
     echo "   - haskell"
+    echo "   - bash"
     echo "   - dotnet (aliases: csharp, fsharp)"
     echo "   - typescript (aliases: ts, javascript, js)"
 }
@@ -48,6 +49,7 @@ fi
 case "$1" in
 "python") move_mise_toml "python" ;;
 "haskell") move_mise_toml "haskell" ;;
+"bash") move_mise_toml "bash" ;;
 "dotnet" | "csharp" | "fsharp") move_mise_toml "dotnet" ;;
 "typescript" | "ts" | "javascript" | "js") move_mise_toml "typescript" ;;
 *)
